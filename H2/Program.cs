@@ -20,7 +20,7 @@ namespace H2
                     {
                         Console.Write($"* ");
                     }
-                    else if (j <= left && j <= right) //Б, И, Е, Ж, И, Б
+                    else if (j <= left && j <= right) //Б, И, Е, Ж
                     //else if (j <= left && j >= right) //K, Г, Д
                     //else if (j >= left && j >= right) //З
                     //else if (j >= left && j <= right) //A, В
